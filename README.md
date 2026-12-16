@@ -1,4 +1,4 @@
-# RefCheck: mã nguồn và nhật ký chạy
+# RefCheck
 
 Thư mục này chứa mã nguồn Google Apps Script của RefCheck, tài liệu mô tả quy tắc tra cứu/phân loại. Mỗi lượt kiểm tra được gắn một `run_id` để nối kết quả với nhật ký thực thi và hiệu năng API.
 
