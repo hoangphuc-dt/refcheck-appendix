@@ -20,6 +20,10 @@ Thư mục này chứa mã nguồn Google Apps Script của RefCheck, tài liệ
 | `appsscript.json` | Cấu hình Apps Script: runtime, dịch vụ nâng cao, quyền truy cập Web App và OAuth scopes. |
 | `A_config.md` | Cấu hình tra cứu, ngưỡng, trọng số, retry và cache. |
 | `B_rules.md` | Quy tắc đối chiếu và phân loại kết quả. |
+| `C_logs/` | Nhật ký thực thi, hiệu năng API và mẫu Test Log (`RefCheck_Log_20261115_0057.xlsx`). |
+| `D_dataset.csv` | Danh mục 49 bài nguồn (số mục, tên, DOI) dùng để kiểm thử. |
+| `E_survey/` | Tài liệu khảo sát thực trạng và nhu cầu sử dụng (`Survey_notes.md`). |
+| `F_comparison/` | Tập mẫu và báo cáo so sánh giữa RefCheck (chúng tôi) và RefChecker (MIT) (`comparison_report.md`). |
 
 ## Ngày chạy và thông tin lượt chạy
 
